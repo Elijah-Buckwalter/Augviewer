@@ -1,2 +1,5 @@
 numpy
 Pillow>=9.1
+scipy
+soundfile
+sounddevice
