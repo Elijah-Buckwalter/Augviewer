@@ -4,7 +4,7 @@ import sys
 import tkinter as tk
 from tkinter import filedialog, ttk
 from PIL import Image, ImageTk
-import dataset
+import dataset as dataset
 from augment import AUGS, CHANNEL_KEYS, apply
 
 FONT = ("Courier", 10)
